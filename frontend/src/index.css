@@ -1,0 +1,9 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+html, body{
+  height: 100%;
+  margin: 0;              /*These four codes are to make the work we are doing fill the entire screen*/
+  padding: 0;
+}

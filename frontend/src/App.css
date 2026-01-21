@@ -1,0 +1,57 @@
+.myBackground{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #3fd5fb;     /*This code and the one directly below were gotten from cssgradient.io*/
+    background: radial-gradient(circle, rgba(63, 213, 251, 1) 5%, rgba(204, 161, 59, 0.78) 52%);;
+}
+
+.whiteBox{
+    background-color: white;
+    padding: 20px;
+    min-width: 300px;
+    height: 70%;
+    width: 25%;
+    border: 1px solid #333;
+}
+
+.itemBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+}
+ 
+#loginemail{
+    padding-top: 60px;
+}
+
+#loginbutton{
+    padding-top: 70px;
+}
+
+#registerbutton{
+    padding-top: 45px;
+}
+
+#links{
+    text-decoration: none;
+    color: black;
+}
+
+.title{
+    font-size: 30px;
+    color: #333;
+}
+
+.myForm, 
+.myButton{
+    width: 100%;
+}
+
+.myButton{
+     background: #050c8c !important ;     /*!important is used to override any existing inbuilt property of the element being styled*/
+}
